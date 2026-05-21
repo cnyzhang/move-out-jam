@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bdf2ff"/>
+      <stop offset="100%" stop-color="#7fc7e2"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Water waves -->
+  <path d="M0 38 Q8 34 16 38 Q24 42 32 38 Q40 34 48 38 Q56 42 64 38 L64 64 L0 64Z" fill="rgba(255,255,255,0.45)"/>
+  <path d="M0 46 Q10 42 20 46 Q30 50 40 46 Q50 42 64 46 L64 64 L0 64Z" fill="rgba(255,255,255,0.3)"/>
+  <!-- Ship hull -->
+  <g transform="translate(32,30)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="8" rx="18" ry="4" fill="rgba(20,92,128,0.2)"/>
+    <!-- Hull -->
+    <path d="M-15,-2 L10,-4 L16,0 L14,6 Q0,8 -15,6Z" fill="#5cc8ff"/>
+    <path d="M-15,1 L14,1 L14,6 Q0,8 -15,6Z" fill="rgba(0,0,0,0.15)"/>
+    <!-- Funnel -->
+    <rect x="-11" y="-12" width="5" height="11" rx="1.5" fill="#3a4048"/>
+    <rect x="-11" y="-9" width="5" height="2.5" fill="#5cc8ff"/>
+    <rect x="-12" y="-13.5" width="7" height="2.5" rx="1" fill="#1a1d22"/>
+    <!-- Cabin -->
+    <rect x="-7" y="-9" width="10" height="8" rx="2" fill="#f4f7fa" stroke="rgba(35,55,76,0.2)" stroke-width="0.8"/>
+    <rect x="-5" y="-7" width="3" height="2.5" rx="1" fill="#fff7d7"/>
+    <rect x="-1" y="-7" width="3" height="2.5" rx="1" fill="#fff7d7"/>
+    <!-- Cargo -->
+    <rect x="4" y="-6" width="6" height="3.5" rx="1.2" fill="#ff8f3d" stroke="rgba(0,0,0,0.12)" stroke-width="0.5"/>
+    <rect x="4" y="-10" width="6" height="3.5" rx="1.2" fill="#ffd166" stroke="rgba(0,0,0,0.12)" stroke-width="0.5"/>
+    <!-- Mast -->
+    <line x1="10" y1="-2" x2="10" y2="-14" stroke="rgba(60,70,85,0.5)" stroke-width="1"/>
+    <!-- Flag -->
+    <path d="M10,-12 L6,-10 L6.5,-12Z" fill="#5cc8ff" opacity="0.85"/>
+    <!-- Arrow on hull -->
+    <path d="M-2,2 L-5,1 L-5,1.6 L-7,1.6 L-7,2.4 L-5,2.4 L-5,3Z" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unravel Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-tag">Game Studio Prototype</div>
+          <h1>Unravel Prototype</h1>
+          <p>Drag each plug into the matching socket and remove every crossing.</p>
+        </div>
+        <div class="hud">
+          <div class="hud-card">
+            <span class="hud-label">Level</span>
+            <span id="level-label" class="hud-value">1 / 4</span>
+          </div>
+          <div class="hud-card">
+            <span class="hud-label">Moves</span>
+            <span id="moves-label" class="hud-value">0</span>
+          </div>
+          <div class="hud-card">
+            <span class="hud-label">Crossings</span>
+            <span id="crossings-label" class="hud-value">0</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="actions">
+        <button id="reset-button" class="action-button secondary" type="button">Reset</button>
+        <button id="hint-button" class="action-button secondary" type="button">Hint</button>
+        <button id="next-button" class="action-button" type="button">Next Level</button>
+      </section>
+
+      <section class="board-frame">
+        <svg id="game" viewBox="0 0 900 1400" aria-label="Untangle board"></svg>
+        <div class="board-copy">
+          <div id="status" class="status">Drag a plug to a matching socket.</div>
+          <div class="legend">
+            <span>Goal: matching colors + zero line crossings</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-card">
+        <div id="overlay-kicker" class="overlay-kicker">Level Clear</div>
+        <h2 id="overlay-title" class="overlay-title">Board untangled.</h2>
+        <p id="overlay-body" class="overlay-body">Ready for the next knot?</p>
+        <div class="overlay-actions">
+          <button id="overlay-reset" class="action-button secondary" type="button">Replay</button>
+          <button id="overlay-next" class="action-button" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

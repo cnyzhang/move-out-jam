@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Move-Out Jam: Harbor Rush</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0a526b" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="brand">Harbor Rush Event</div>
+      <div class="panel">
+        <div id="status">Clear the sea channels before the tide turns.</div>
+        <div id="score">Sailed out: 0 / 0</div>
+        <div id="level">Level 1 / 12</div>
+        <div id="moves">Moves: 0</div>
+        <div class="economy">
+          <span id="chapter">Harbor Starters</span>
+          <span>Coins: <strong id="coins">0</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden" aria-live="polite">
+      <div class="overlay-card">
+        <div id="overlay-kicker" class="overlay-kicker">Level Clear</div>
+        <div id="overlay-title" class="overlay-title">Shipping wave cleared.</div>
+        <div id="overlay-body" class="overlay-body">Ready for the next board?</div>
+        <div id="overlay-stars" class="overlay-stars">[***]</div>
+        <div class="overlay-actions">
+          <button id="retry-button" class="overlay-button secondary" type="button">Retry</button>
+          <button id="next-button" class="overlay-button primary" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="tutorial-overlay" class="tutorial-overlay hidden" aria-live="polite">
+      <div class="tutorial-card">
+        <div class="tutorial-hand">&#x1F446;</div>
+        <div class="tutorial-title">How to Play</div>
+        <div class="tutorial-step"><strong>Tap</strong> a ship to preview its channel</div>
+        <div class="tutorial-step"><strong>Tap again</strong> to sail it forward</div>
+        <div class="tutorial-step">Clear all ships through their <strong>matching-color exits</strong></div>
+        <button id="tutorial-got-it" class="tutorial-button" type="button">Got it</button>
+      </div>
+    </div>
+
+    <main class="game-shell">
+      <canvas id="game" width="900" height="1400" aria-label="Move-Out Jam board"></canvas>
+      <div class="action-bar">
+        <button id="undo-button" class="action-pill" type="button" title="Undo (U)">↩</button>
+        <button id="hint-button" class="action-pill primary" type="button" title="Hint (H)">💡</button>
+        <button id="reset-button" class="action-pill" type="button" title="Retry (R)">↺</button>
+        <button id="map-button" class="action-pill" type="button" title="Levels">☰</button>
+        <button id="shop-button" class="action-pill shop-pill" type="button" title="Shop">🛒</button>
+      </div>
+      <div class="key-hints">
+        <kbd>R</kbd> Retry
+        <kbd>U</kbd> Undo
+        <kbd>H</kbd> Hint
+        <kbd>N</kbd> Next
+      </div>
+      <nav id="chapter-rail" class="chapter-rail" aria-label="Level select"></nav>
+    </main>
+
+    <!-- Shop overlay -->
+    <div id="shop-overlay" class="shop-overlay hidden" aria-live="polite">
+      <div class="shop-card">
+        <div class="shop-header">
+          <span class="shop-title">Shipwright's Guild</span>
+          <button id="shop-close" class="shop-close" type="button">&times;</button>
+        </div>
+        <div class="shop-coins">Your Coins: <strong id="shop-coins-display">0</strong></div>
+        <div class="shop-tabs">
+          <button id="shop-tab-skins" class="shop-tab active" type="button">Skins</button>
+          <button id="shop-tab-powerups" class="shop-tab" type="button">Power-ups</button>
+        </div>
+        <div id="shop-content" class="shop-content"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

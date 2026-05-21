@@ -1,0 +1,18 @@
+{
+  "name": "Move-Out Jam: Harbor Rush",
+  "short_name": "Harbor Rush",
+  "description": "Slide, clear, and outsmart the jam. A relaxing nautical puzzle game.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#a7edff",
+  "theme_color": "#0a526b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
